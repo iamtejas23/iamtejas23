@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/tejas-mane-9621221b4" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
+  <a href="https://www.linkedin.com/in/iamtejas23/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
   <a href="https://twitter.com/iamtejas23" target="_blank"><img src="https://skillicons.dev/icons?i=twitter" height="40"/></a>
   <a href="mailto:tsmane8787@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" height="40"/></a>
 </p>
 
 <p align="center">
   <a href="https://tejasmane.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0078FF?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://tejasmane.netlify.app/assets/Tejas.pdf"><img src="https://img.shields.io/badge/Resume-000000?style=flat-square&logo=readdotcv&logoColor=white" /></a>
+  <a href="https://github.com/iamtejas23/personal-portfolio/blob/main/src/assets/TejasManeResume.pdf"><img src="https://img.shields.io/badge/Resume-000000?style=flat-square&logo=readdotcv&logoColor=white" /></a>
 </p>
 
 <p align="center">
